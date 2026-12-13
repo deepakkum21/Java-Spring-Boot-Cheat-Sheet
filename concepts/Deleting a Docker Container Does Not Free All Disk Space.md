@@ -1,6 +1,6 @@
 # Why Deleting a Docker Container (`docker rm`) Does Not Free All Disk Space — Interview Study Guide
 
-**Source:** _Database Sharding Explained for Beginners (with Hands-On Labs)_ (`https://youtube.com/shorts/6dzjd6wk1EE?si=OJNNHr2XZf2rHS54`)
+**Source:** (`https://youtube.com/shorts/6dzjd6wk1EE?si=OJNNHr2XZf2rHS54`)
 
 ## 1. The Scenario & Symptom
 

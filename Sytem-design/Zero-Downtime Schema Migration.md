@@ -1,6 +1,6 @@
 # Zero-Downtime Schema Migration (Adding a Column to a Large Table) — Interview Study Guide
 
-**Source:** _Database Sharding Explained for Beginners (with Hands-On Labs)_ (`https://youtube.com/shorts/zKa4FXts6Go?si=Rne9c-V3uKLue3QG`)
+**Source:** (`https://youtube.com/shorts/zKa4FXts6Go?si=Rne9c-V3uKLue3QG`)
 
 ## 1. The Problem & Why Not to Do It in One Transaction
 

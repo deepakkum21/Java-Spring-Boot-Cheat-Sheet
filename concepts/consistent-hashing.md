@@ -1,6 +1,6 @@
 # Consistent Hashing vs. Modulo Sharding — Interview Study Guide
 
-**Source:** _Database Sharding Explained for Beginners (with Hands-On Labs)_ (`https://youtube.com/shorts/AIuZExZFHNU?si=-bLDfAORM-ScU6Cu`)
+**Source:** (`https://youtube.com/shorts/AIuZExZFHNU?si=-bLDfAORM-ScU6Cu`)
 
 ## 1. The Problem with Modulo Sharding (`user_id % N`)
 
