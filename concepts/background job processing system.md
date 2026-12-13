@@ -1,6 +1,8 @@
-# Background Job Processing System — Interview Study Guide
+# Background Job Processing System
 
-**Source:** _Database Sharding Explained for Beginners (with Hands-On Labs)_ (`https://youtube.com/shorts/xc4nXaKQp7s?si=eD8EsUCKY1-7otly`)
+![background job processing system](./img/background%20job%20processing%20system.png)
+
+**Source:** (`https://youtube.com/shorts/xc4nXaKQp7s?si=eD8EsUCKY1-7otly`)
 
 ## 1. Evolution & Failure Modes
 

@@ -1,4 +1,6 @@
-# Consistent Hashing vs. Modulo Sharding — Interview Study Guide
+# Consistent Hashing vs. Modulo Sharding
+
+![Consistent Hashing](./img/consistent-hashing-DB-sharding.png)
 
 **Source:** (`https://youtube.com/shorts/AIuZExZFHNU?si=-bLDfAORM-ScU6Cu`)
 

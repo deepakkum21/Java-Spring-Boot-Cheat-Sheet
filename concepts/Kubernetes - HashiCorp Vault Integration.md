@@ -1,4 +1,6 @@
-# Kubernetes + HashiCorp Vault Integration — Interview Study Guide
+# Kubernetes + HashiCorp Vault Integration
+
+![hashicorp vault](./img/hashicorp-vault.png)
 
 **Source:** (`https://www.youtube.com/shorts/H5NR9Ocqhvc`)
 
