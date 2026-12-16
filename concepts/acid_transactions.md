@@ -1,4 +1,4 @@
-# ACID Transactions — Database Interview Study Guide
+# ACID Transactions
 
 > **Interview Strategy:** Don't just recite what A-C-I-D stands for. For each letter, explain **what breaks in production without it** and **how the database engine prevents it**, then tie in isolation trade-offs and a concrete production example.
 
